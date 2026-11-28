@@ -1,5 +1,4 @@
-/* Exercício 7 – Lista ordenada
-Cada novo elemento é inserido diretamente na posição correta, sem vetores auxiliares. */
+
 
 #include <stdio.h>
 #include <stdlib.h>
