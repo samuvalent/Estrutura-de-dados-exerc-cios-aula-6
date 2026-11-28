@@ -1,5 +1,3 @@
-/* Exercício 3 – Inserção no final
-A inserção no final percorre a lista até o último nó (O(n)). A inserção no início não percorre a lista (O(1)). */
 
 #include <stdio.h>
 #include <stdlib.h>
