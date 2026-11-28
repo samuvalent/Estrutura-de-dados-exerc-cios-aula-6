@@ -1,5 +1,4 @@
-/* Exercício 10 – Gerenciamento de tarefas
-Menu para cadastrar, listar, buscar por ID, concluir e remover tarefas. Os IDs são gerados automaticamente. */
+
 
 #include <stdio.h>
 #include <stdlib.h>
