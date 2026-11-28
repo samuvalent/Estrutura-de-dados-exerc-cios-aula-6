@@ -1,5 +1,4 @@
-/* Exercício 6 – Estatísticas da lista
-Um único laço calcula quantidade, maior, menor, soma e média. Se a lista estiver vazia, a função informa isso. */
+
 
 #include <stdio.h>
 #include <stdlib.h>
