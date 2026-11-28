@@ -1,5 +1,4 @@
-/* Exercício 4 – Busca sequencial
-A função retorna o endereço do primeiro nó encontrado ou NULL. A posição começa em 1. */
+
 
 #include <stdio.h>
 #include <stdlib.h>
