@@ -1,5 +1,4 @@
-/* Exercício 9 – União de listas
-O último nó da primeira lista aponta para o primeiro nó da segunda. Nenhum nó novo é criado durante a união. */
+
 
 #include <stdio.h>
 #include <stdlib.h>
