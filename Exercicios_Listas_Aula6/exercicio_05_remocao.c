@@ -1,5 +1,3 @@
-/* Exercício 5 – Remoção
-Remove o primeiro nó, o último nó ou a primeira ocorrência do valor informado. A lista é exibida após cada remoção. */
 
 #include <stdio.h>
 #include <stdlib.h>
