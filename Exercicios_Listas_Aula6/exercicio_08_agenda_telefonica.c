@@ -1,5 +1,4 @@
-/* Exercício 8 – Agenda telefônica
-Menu para cadastrar, buscar pelo nome exato, remover e listar contatos. Os dados ficam somente na memória. */
+
 
 #include <stdio.h>
 #include <stdlib.h>
